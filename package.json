@@ -1,0 +1,14 @@
+{
+  "name": "ai-consulting-app",
+  "version": "1.0.0",
+  "description": "AI 컨설팅 앱 - AI 기반 비즈니스 컨설팅 서비스",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  }
+}
